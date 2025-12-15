@@ -1,0 +1,14 @@
+version: '3.9'
+services:
+  customer_service:
+    build: ./customer_service
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./customer_service:/app
+  opportunity_service:
+    build: ./opportunity_service
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./opportunity_service:/app
